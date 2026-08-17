@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Hotel booking confirmation page</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css?family=DM+Mono:300,300italic,regular,italic,500,500italic" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=DM+Sans:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Fraunces:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar starts -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="assets/images/icon-sun.svg" alt="Sun">
+      <div class="text">
+        <h2 class="special">Maison </h2>
+        <h2 class="soleil">Soleil</h2>
+      </div>
+      <div class="mobile-menu">
+        <div class="hamburger view">
+          <a href="#">
+            <img src="assets/images/icon-menu.svg" alt="">
+          </a>
+        </div>
+        <div class="close hidden">
+          <a href="#">
+            <img src="assets/images/icon-close.svg" alt="">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Guest navigation -->
+    <nav class="main-nav">
+      <ul class="navigation">
+        <a href="#">
+        <li id="nav-item-special">
+          <div class="text">
+            <img src="assets/images/icon-bed.svg" alt="bed">
+            Your stay
+          </div>
+          <div class="number">
+            1
+          </div>
+        </li>
+      </a>
+        <a href="#"><li class="nav-items"><img src="assets/images/icon-house.svg" alt="House">The house</li></a>
+        <a href="#"><li class="nav-items"><img src="assets/images/icon-pin.svg" alt="">Around town</li></a>
+        <a href="#"><li class="nav-items"><img src="assets/images/icon-breakfast-outline.svg" alt="">Breakfast</li></a>
+        <a href="#"><li class="nav-items"><img src="assets/images/icon-mail.svg" alt="">Messages</li></a>
+      </ul>
+      
+    </nav>
+    <div class="weather-app">
+      <!-- Local weather -->
+      <h5>
+        Today in Cassis
+      </h5>
+      <h3 class="temperature">
+        27°
+      </h3>
+      <p>
+        Sunny · light breeze
+      </p>
+    </div>
+    <div class="adress">
+      <div class="est">
+        <h5>Est. 1987</h5>
+      </div>
+      <div class="adress1">
+        <h5>Maison Soleil · 12 Rue des Oliviers · Cassis</h5>
+      </div>
+      <div class="copyright">
+        <h5>© 2026 Maison Soleil</h5>
+      </div>
+    </div>
+  </aside>
+  <!-- Sidebar ends -->
+
+  <!-- Main content starts -->
+  <main class="main-content">
+    <header>
+      <div class="status">
+        <h5>Booking · Confirmed</h5>
+      </div>
+      <div class="welcome-msg">
+        <h1>
+          Bienvenue, 
+        </h1>
+        <h1 class="special">Lucia.</h1>
+      </div>
+      <div class="cta-btn">
+        <button class="secondary-cta"><p>Print receipt</p></button>
+        <button class="primary-cta"><p>Add to calendar</p></button>
+      </div>
+    </header>
+
+      <!-- Booking cards start -->
+    <section class="ticket">
+      <card class="reciept">
+        <!-- Receipt card -->
+        <div class="ticket-header">
+          <div class="ticket-col-1">
+            <h5>Receipt</h5>
+            <h4>Your stay</h4>
+          </div>
+          <div class="ticket-col-2">
+            <h5>№ MS-2026</h5>
+            <h5>0421-AH</h5>
+          </div>
+        </div>
+        <div class="ci-co">
+          <div class="check-in">
+            <h5>Check in</h5>
+            <h4>25 Apr</h4>
+            <p>Saturday · 15:00</p>
+          </div>
+          <div class="check-out">
+            <h5>Check out</h5>
+            <h4>29 Apr</h4>
+            <p>Wednesday · 11:00</p>
+          </div>
+        </div>
+        <div class="room-info">
+          <div class="room-col-1">
+            <p>Room · La Garrigue · 4 nights</p>
+            <p>Breakfast · 2 guests</p>
+            <p class="special-p">Tourist tax</p>
+          </div>
+          <div class="room-col-2">
+            <p>€ 620.00</p>
+            <p>€ 96.00</p>
+            <p class="special-p">€ 14.40</p>
+          </div>
+        </div>
+        <div class="total">
+          <div class="total-col-1">
+            <h5>Total paid</h5>
+            <h5 class="small">Paid · Wise · GBP</h5>
+          </div>
+          <div class="total-col-2">
+            <h4>€ 730.40</h4>
+            <img src="assets/images/icon-barcode.svg" alt="Barcode">
+          </div>
+        </div>
+      </card>
+      
+      <div class="background-sun">
+        <img src="assets/images/icon-sun.svg" alt="">
+      </div>
+      
+      <!-- Note from host card -->
+      <card class="welcome-card">
+        <div class="welcome-content">
+          <div class="welcome-header">
+            <h5>Welcome</h5>
+            <img src="assets/images/icon-sun.svg" alt="Sun">
+          </div>
+          <p class="note">A note from your host, </p>
+          <p class="name">Margaux.</p>
+          <p class="text">We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.</p>
+          <h5>Room</h5>
+          <h4 class="room-name">La Garrigue</h4>
+        </div>
+        </card>
+        <!-- Hover text start -->
+         <div class="hover-text">
+          <img src="assets/images/icon-sparkle.svg" alt="Sparkle" width="8px">
+          <p>Hover to fan</p>
+          <img src="assets/images/icon-sparkle.svg" alt="Sparkle" width="8px">
+         </div>
+        <!-- Hover text end -->
+      </section>
+      <!-- Booking cards end -->
+
+    
+      <!-- Guest info row starts -->
+      <section class="details">
+
+        <!-- Arrival -->
+      <card class="three-cards" id="arrival">
+        <div class="card-title">
+          <img src="assets/images/icon-key.svg" alt="Key">
+          <h3>Arrival</h3>
+          <h4>01</h4>
+        </div>
+        <h5>Check-in from 15:00</h5>
+        <p class="small">Sat, 25 April</p>
+        <p>Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.</p>
+      </card>
+      
+      <!-- Wifi -->
+      <card class="three-cards" id="wi-fi">
+        <div class="card-title">
+          <img src="assets/images/icon-wifi.svg" alt="Wifi">
+          <h3>Wifi</h3>
+          <h4>02</h4>
+        </div>
+        <h5>Le Soleil · Guest</h5>
+        <p class="small">Password below</p>
+        <div class="network-pw">
+          <div class="network-title">
+            <h6>Network</h6>
+          </div>
+          <div class="network-user">
+            <p class="small">Le Soleil · Guest</p>
+          </div>
+        </div>
+        <div class="network-pw">
+          <div class="network-title">
+            <h6>Password</h6>
+          </div>
+          <div class="network-user">
+            <p class="small">soleil-2026</p>
+            <button class="copy-btn">Copy</p></button>
+          </div>
+        </div>
+      </card>
+      
+      <!-- Breakfast -->
+      <card class="three-cards" id="breakfast">
+        <div class="card-title">
+          <img src="assets/images/icon-breakfast.svg" alt="Breakfast">
+          <h3>Breakfast</h3>
+          <h4>03</h4>
+        </div>
+        <h5>Served 8 - 10:30</h5>
+        <p class="small">On the terrace</p>
+        <p>Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.</p>
+      </card>
+    </section>
+    <!-- Guest info row ends -->
+  </main>
+  <!-- Main content ends -->
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Sofia Berthsjö Svensson</a>.
+  </footer>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

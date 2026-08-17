@@ -1,0 +1,588 @@
+@import'sass/_variables';
+@import'sass/_base';
+@import'sass/_typography';
+
+
+.container{
+    display:flex;
+    flex-wrap: wrap;
+    .sidebar{
+        left: 0;
+        flex-wrap: wrap;
+        flex-direction: column;
+        display: flex;
+        flex: 0 0 100%;
+        @media(min-width: $desktop){
+            display:flex;
+            flex: 0 0 15%;
+            border-right: 1px solid $border-color;
+            padding: 0 1.25rem;
+        }
+        &.mob-menu{
+            height: 100vh;
+            padding: 1 rem;
+            .main-nav{
+                display:block;
+            }
+            .weather-app{
+                display:block;
+            }
+            .adress{
+                display:block;
+            }
+        }
+        .logo{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            padding: 1rem;
+            border-bottom: 1px solid $border-color;
+            .mobile-menu{
+                margin-left: auto;
+                padding: 16px;
+                .view{
+                    display: initial;
+                    @media(min-width: $desktop){
+                        display:none;
+                    }
+                }
+                .hidden{
+                    display: none;
+                }
+            }
+            @media(min-width: $desktop){
+                padding: 16px 0;
+            }
+            .soleil{
+                font-weight: 600;
+            }
+        }
+        .main-nav{
+            flex: 1;
+            display:none;
+            @media (min-width: $desktop){
+                display:block;
+            }
+            .navigation{
+                list-style: none;
+                color: $specialtext-color;
+                padding-top: 16px;
+                a{
+                    color: $specialtext-color;
+                }
+                .nav-items{
+                    padding: 12px;
+                    display: flex;
+                    justify-content: flex-start;
+                    transition: background-color  0.4s;
+                    img{
+                        margin-right: 8px;
+                    }
+                    &:hover{
+                        background-color: white;
+                        border-radius: 10px;
+                        box-shadow: 2px 2px 5px #0000001b;
+                    }
+                }
+                #nav-item-special{
+                    display: flex;
+                    justify-content: space-between;
+                    padding: 12px;
+                    transition: background-color  0.4s;
+                    .text{
+                        display: flex;
+                        align-items: center;
+                        img{
+                            margin-right: 8px;
+                        }
+                    }
+                    .number{
+                        background-color: $arrival-color;
+                        font-size: 12px;
+                        font-weight: 500;
+                        font-family: 'Fraunces';
+                        padding: 0 10px;
+                        border-radius: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        color: white;
+                    }
+                    &:hover{
+                        background-color: white;
+                        border-radius: 10px;
+                        box-shadow: 2px 2px 5px #0000001b;
+                    }
+                }
+            }
+        }
+        .weather-app{
+            color: #4E4037;
+            background-color: #F4D98A;
+            border-radius: 16px;
+            padding: 20px;
+            background-image: url("assets/images/icon-weather.svg");
+            background-repeat: no-repeat;
+            background-position: 110% -30%;
+            margin-bottom: 20px;
+            display:none;
+            @media (min-width: $desktop){
+                display: block;
+            }
+            h5{
+                color: #775D22;
+            }
+            .temperature{
+                font-size: 2.25rem;
+                padding: 8px 0;
+            }
+
+        }
+        .adress{
+            display: none;
+            border-top: 1px solid $border-color;
+            padding-top: 20px;
+            flex: 0 0 10%;
+            flex-direction: column;
+            justify-content: space-between;
+            @media(min-width: $desktop){
+                display: flex;
+                
+            }
+        }
+    }
+    .main-content{
+        @media(min-width: $desktop){   
+            display: flex;
+            flex-wrap: wrap;
+            align-content: flex-start;
+            flex: 0 0 85%;
+            }
+        header{
+            flex: 0 0 100%;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 30px;
+            .status{
+                flex: 0 0 100%;
+                letter-spacing: 0.2rem;
+                padding: 8px 0;
+            }
+            .welcome-msg{
+                flex: 0 0 100%;
+                display: flex;
+                gap: 4px;
+                padding-bottom: 20px;
+                @media(min-width: $tablet){   
+                    flex: 0 0 50%;
+            }
+            }
+            .cta-btn{
+                flex:1;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 1rem;
+                @media(min-width: $tablet){   
+                    justify-content: flex-end;
+                    flex: 0 0 50%;
+            }
+                .secondary-cta, .primary-cta{
+                    border: 0;
+                    border-radius: 16px;
+                    padding: 8px 16px;
+                    p{
+                        font-weight: 600;
+                    }
+
+                }
+                .secondary-cta{
+                    background-color: white;
+                    color: #000;
+                    border: 1px solid $border-color;
+                    transition: background-color  0.4s;
+                    &:hover{
+                        background-color: $border-color;
+                    }
+                }
+                .primary-cta{
+                    background-color: #28231D;
+                    color: $bg-color;
+                    transition: background-color  0.4s;
+                    &:hover{
+                        background-color: #3E3526;
+                    }
+
+                }
+            }
+        }
+        .ticket{
+            display: flex;
+            justify-content: center;
+            flex: 0 0 100%;
+            flex-wrap: wrap;
+            padding: 1.25rem 0;
+            margin-bottom: 3rem;
+            @media(min-width: $desktop){   
+                padding: 2.5rem;
+                margin-bottom: initial;
+            }
+            &:hover{
+                .reciept{
+                    transform: rotate(5deg) translate(-8px);
+                }
+                .welcome-card{
+                    transform: rotate(-5deg) translate(8px);
+                }
+                .background-sun{
+                    opacity: 100;
+                }
+            }
+            .reciept, .welcome-card{
+                border-radius: 20px;
+                padding: 1.25rem;
+                box-shadow: 0px 20px 50px hsla(0, 0%, 0%, 0.259);
+                transition: transform 0.7s;
+            }
+            .background-sun{
+                display: none;
+                align-items: center;
+                opacity: 0;
+                transition: opacity 0.7s;
+                
+                @media(min-width: $desktop){   
+                    display: flex;
+            }
+                
+                img{
+                    width: 150px;
+                }
+            }
+            .reciept{
+                background-color: white;
+                flex: 0 0 80%;
+                transform: rotate(-5deg);
+                display: flex;
+                flex-wrap: wrap;
+                align-content: flex-start;
+                order: 2;
+                
+                @media(min-width: $desktop){   
+                    order: initial;
+                    transform: rotate(-5deg) translate(75px);
+                    flex: 0 0 450px;
+                }
+                
+                .ticket-header{
+                    flex: 0 0 100%;
+                    display: flex;
+                    border-bottom: 1px solid $border-color;
+                    padding-bottom: 20px;
+                }
+                .ticket-col-1, .ticket-col-2{
+                    flex: 0 0 50%;
+                }
+                .ticket-col-2{
+                    text-align: right;
+                }
+                .ci-co{
+                    flex: 0 0 100%;
+                    display: flex;
+                    border-bottom: $border;
+                    .check-in, .check-out{
+                        flex: 0 0 50%;
+                        text-align: center;
+                        padding: 20px;
+                        h5{
+                            font-size: 0.70rem;
+                            margin: 8px;
+                        }
+                        h4{
+                            font-size: 2rem;
+                            font-weight: 400;
+                            margin: 8px;
+                        }
+                        p{
+                            font-size: 0.875rem;
+                        }
+                    }
+                }
+                .room-info{
+                    flex: 0 0 100%;
+                    display: flex;
+                    border-bottom: $border;
+                    .room-col-1, .room-col-2{
+                        padding: 20px 0;
+                        p{
+                            margin: 8px;
+                        }
+                        .special-p{
+                            color: $specialtext-color
+                        }
+                    }
+                    .room-col-1{
+                        flex:1;
+                        font-size: 14px;
+                        @media(min-width: $tablet){   
+                            font-size: initial;
+                        }
+                    }
+                    .room-col-2{
+                        text-align: right;
+                        flex:0 0 30%;
+                        font-size: 14px;
+                        @media(min-width: $tablet){   
+                            font-size: initial;
+                        }
+                    }
+                }
+                .total{
+                    padding: 20px 0 10px 0;
+                    flex: 0 0 100%;
+                    display: flex;
+                    .total-col-1, .total-col-2{
+                        flex: 0 0 50%;
+                    }
+                    .total-col-1{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        .small{
+                            font-size: 0.65rem;
+                        }
+                    }
+                    .total-col-2{
+                        text-align: right;
+                        display: flex;
+                        flex-wrap: wrap;
+                        justify-content: right;
+                        @media(min-width: $desktop){   
+                            padding: 0 1.25em 0 0;
+                        }
+                        h4{
+                            flex: 0 0 100%;
+                            margin-bottom: 8px;
+                        }
+                    }
+                }
+            }
+            .welcome-card{
+                background: radial-gradient(circle at 100% 0%, rgba(220, 117, 59, 1) 0%, rgba(161, 61, 29, 1) 100%);;
+                flex: 0 0 80%;
+                transform: rotate(5deg);
+                padding: 20px;
+                @media(min-width: $desktop){   
+                    transform: rotate(5deg) translate(-75px);
+                    flex: 0 0 450px;
+            }
+                .welcome-header{
+                    flex:1;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: 5rem;
+                    padding: 0 1.25rem;
+                    @media(min-width: $tablet){   
+                        padding: initial;
+                    }
+                    h5{
+                        flex: 0 0 89%;
+                        color: #FFC3A6;
+                    }
+                }
+                .welcome-content{
+                    display: flex;
+                    flex-wrap: wrap;
+                    border-top: 1px dashed #D56F47;
+                    padding: 20px 0;
+                    h5{
+                        flex: 0 0 89%;
+                        color: #FFC3A6;
+                    }
+                    .note, .name{
+                        flex: 0 0 100%;
+                        font-family: 'Fraunces';
+                        font-style: italic;
+                        font-weight: 300;
+                    }
+                    .note{
+                        font-size: 1.25rem;
+                        color: #FFE69D;
+                    }
+                    .name{
+                        font-size: 2.2rem;
+                        color: white;
+                        margin-bottom: 20px;
+                    }
+                    .text{
+                        color: white;
+                        margin-bottom: 90px;
+                    }
+                    .room-name{
+                        color: white;
+                        font-weight: 300;
+                        font-size: 1.2rem;
+                    }
+                }
+            }
+        }
+        .hover-text{
+            display: none;
+            gap: 8px;
+            flex: 0 0 100%;
+            justify-content: center;
+            margin: 20px;
+            color: $specialtext-color;
+            @media(min-width: $desktop){   
+                display: flex;
+            }
+            p{
+                text-transform: uppercase;
+                font-size: 0.6rem;
+                font-family: 'DM Mono';
+                letter-spacing: 0.1rem;
+            }
+        }
+        
+        .details{
+            display: flex;
+            justify-content: space-between;
+            padding: 0 1rem;
+            flex-wrap: wrap;
+            @media(min-width: $desktop){   
+                padding: 0 3rem;
+            }
+            .three-cards{
+                flex: 0 0 100%;
+                border-radius: 20px;
+                border: 1px solid #0000001b;
+                box-shadow: 0px 20px 40px #00000013;
+                padding: 20px;
+                margin-bottom: 1rem;
+                @media(min-width: $tablet){   
+                    flex: 0 0 32%;
+                    margin-bottom: initial;
+            }
+                background-color: #FFF;
+                .card-title{
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 32px;
+                    img{
+                        border-radius: 8px;
+                        padding: 8px;
+                        margin: 0 8px 0 0;
+                    }
+                    h3{
+                        font-family: DM Mono;
+                        text-transform: uppercase;
+                        font-size: 0.9rem;
+                        letter-spacing: 0.1rem;
+                        font-weight: 600;
+                    }
+                    h4{
+                        margin-left: auto;
+                    }
+                }
+                h5{
+                    flex: 0 0 100%;
+                    font-family: 'Fraunces';
+                    font-weight: 400;
+                    font-size: 1.5rem;
+                    text-transform: none;
+                    color: #000;
+                    margin-bottom: 16px;
+                }
+                .small{
+                    font-size: 0.8rem;
+                    color:$specialtext-color;
+                    margin-bottom: 16px;
+                }
+            }
+            
+            #arrival{
+                .card-title{
+                    img{
+                        background-color: #B43D13;
+                    }
+                    h3, h4{
+                        color: #B43D13;
+                    }
+                }
+                
+            }
+
+            #wi-fi{
+                .card-title{
+                    img{
+                        background-color: #576AC5;
+                    }
+                    h3, h4{
+                        color: #576AC5;
+                    }
+                }
+                .network-pw{
+                flex: 0 0 100%;
+                display: flex;
+                align-items: center;
+                background-color: #e9e8e8;
+                justify-content: space-between;
+                border-radius: 6px;
+                margin-bottom: 4px;
+                padding: 8px;
+                .network-title{
+                    flex: 1;
+                }
+                .network-user{
+                    flex:1;
+                    display:flex;
+                    align-items: center;
+                    text-align: right;
+                    .small{
+                        flex: 1;
+                        margin: 0;
+                    }
+                    .copy-btn{
+                        background-color: transparent;
+                        border: 1px solid #dad9d9;
+                        border-radius: 80px;
+                        padding: 6px 8px;
+                        text-transform: uppercase;
+                        font-family: 'DM Mono';
+                        letter-spacing: 0.05rem;
+                        font-size: 0.65rem;
+                        color: #949494;
+                        margin-left: 8px;
+                        &:hover{
+                            background-color: #d9d8d8;
+
+                        }
+                    }
+                }
+            }
+            }
+
+            #breakfast{
+                .card-title{
+                    img{
+                        background-color: #C04C73;
+                    }
+                    h3, h4{
+                        color: #C04C73;
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+.attribution { 
+    border-top: 1px solid $border-color;
+    padding: 0.5rem;
+    font-size: 0.6875rem; 
+    a { 
+        color: hsl(228, 45%, 44%); 
+    }
+}
+
